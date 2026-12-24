@@ -1,0 +1,1 @@
+var e=[`fire`,`aim`,`use`,`hurry`,`crouch`,`lamp`,`beam`,`charge`,`gel`,`shove`,`call`,`current`,`pistol`,`rail`,`saw`,`next`,`back`],t=[`pelvis`,`chest`,`head`,`upperarm_l`,`lowerarm_l`,`hand_l`,`upperarm_r`,`lowerarm_r`,`hand_r`,`thigh_l`,`calf_l`,`foot_l`,`thigh_r`,`calf_r`,`foot_r`];export{t as n,e as t};
