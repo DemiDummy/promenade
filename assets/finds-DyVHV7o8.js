@@ -1,4 +1,4 @@
-import{Ht as e,ot as t,st as n,u as r}from"./show-D_xPjMFC.js";import{t as i}from"./GLTFLoader-BAl1EyrJ.js";import{i as a,n as o,o as s,t as c}from"./looks-DVq_dySJ.js";import{rt as l}from"./index-VnmVpygP.js";var u=`uniform sampler2D uNoise, uGrain;
+import{Ht as e,ot as t,st as n,u as r}from"./show-xEgNoi8E.js";import{t as i}from"./GLTFLoader-DkjBJSIS.js";import{i as a,n as o,o as s,t as c}from"./looks-DjlWzYdx.js";import{rt as l}from"./index-DLML6bCo.js";var u=`uniform sampler2D uNoise, uGrain;
 float edge(float d) { return sat(.5 - d / max(fwidth(d), 1e-5)); }      // 1 inside, one pixel soft
 float bar(vec2 p, vec2 a, vec2 b, float r) { vec2 q = p - a, w = b - a; return length(q - w * sat(dot(q, w) / dot(w, w))) - r; }
 `,d=`${u}
