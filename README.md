@@ -6,9 +6,9 @@ The sun deck is spotless: teak, striped awnings, rows of shoes. One deck down it
 hour. Contains blood and horror.
 
 **Play it at https://demidummy.github.io/promenade/** (desktop browser, a real graphics card, mouse and keyboard or a gamepad. The first
-visit downloads about 305 MB while the story begins.)
+visit downloads about 336 MB while the story begins.)
 
-An early version. The Sun Deck with its aft terrace, the Gym, the Spa with its treatment rooms, the Stair Lobby, the dining room, the Galley, the Promenade corridor and the Winter Garden are furnished; most other rooms are still plain grey boxes.
+An early version. The Sun Deck with its aft terrace, the Gym, the Spa with its treatment rooms, the Stair Lobby, the dining room, the Galley, the Promenade corridor, the crew corridor, the Sky Suites with their balcony and the Winter Garden are furnished; a few smaller rooms are still plain grey boxes.
 
 ## Credits
 
